@@ -4,7 +4,7 @@ import glsl from 'vite-plugin-glsl'
 export default {
     root: 'src/',
     publicDir: '../static/',
-    base: './THREE-gpgpu-flow-field-particles-shaders',
+    base: '/THREE-gpgpu-flow-field-particles-shaders/',
     server:
     {
         host: true, // Open to local network and display URL
