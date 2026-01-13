@@ -24,7 +24,7 @@ const scene = new THREE.Scene()
 
 // Loaders
 const dracoLoader = new DRACOLoader()
-dracoLoader.setDecoderPath('/draco/')
+dracoLoader.setDecoderPath(import.meta.env.BASE_URL + 'draco/')
 
 const gltfLoader = new GLTFLoader()
 gltfLoader.setDRACOLoader(dracoLoader)
@@ -85,7 +85,7 @@ renderer.setClearColor(debugObject.clearColor)
 /**
  * Load model
  */
-const gltf = await gltfLoader.loadAsync('VertexpaintMaggie.glb')
+const gltf = await gltfLoader.loadAsync(import.meta.env.BASE_URL + 'VertexpaintMaggie.glb')
 
 /**
  * Base Geometry
